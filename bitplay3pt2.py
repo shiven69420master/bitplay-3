@@ -1,0 +1,7 @@
+input("Left shift doubles, right shift halves. Press Enter ")
+print(4 << 1, "4 << 1")
+print(4 << 2, "4 << 2")
+print(4 << 3, "4 << 3")
+print(32 >> 2, "32 >> 2")
+print(32 >> 3, "32 >> 3")
+print(32 >> 4, "32 >> 4")
